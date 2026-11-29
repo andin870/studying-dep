@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="eng">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale="1.0">
+<head>
+<title>divspan</title>
+<style></style>
+
+<div style="background-color: black; text-align: left; font-size: 20px; color: purple;">
+<body>
+<h1>VILLA AFFORDABLE</h1>
+<table>
+<tr>
+<th>Nama</th>
+<th>Daerah</th>
+<th>Harga</th>
+</tr>
+
+<tr>
+<td>Lavita</td>
+<td>Bandung</td>
+<td>250.000</td>
+</tr>
+
+<tr>
+<td>Rumina</td>
+<td>Bandung</td>
+<td>340.000</td>
+</tr>
+<p>Villa di atas sudah melewati <span style="color: blue;">riset resmi</span>
+
+</body>
+</div>
+</html>
+
